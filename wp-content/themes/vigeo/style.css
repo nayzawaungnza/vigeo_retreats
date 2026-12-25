@@ -1,0 +1,2575 @@
+/*
+ Theme Name:   Vigeo
+ Theme URI:    https://wordpress.vecurosoft.com/wellnez/
+ Description:  This is a child theme for Wellnez WordPress Theme
+ Author:       Vecurosoft
+ Author URI: http://vecurosoft.com/
+ Template:     wellnez
+ Version:      1.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Tags:         two-columns, three-columns, left-sidebar, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu, theme-options, editor-style, featured-images, microformats, post-formats,  sticky-post, threaded-comments, translation-ready
+ Text Domain:  vigeo
+*/
+
+/*  [ Add your custom css below ]
+- - - - - - - - - - - - - - - - - - - - */
+:root{
+    --theme-color:#2A153C;
+}
+.header-logo svg, .header-logo img {
+    max-width: 150px;
+    padding: 10px 0;
+}
+li.menu-item.menu-item-currency.vigeo-menu-currency {
+    max-width: 70px;
+}
+.vigeo-menu-currency .selectron23 {
+   
+    vertical-align: middle;
+}
+.vigeo-menu-currency  .selectron23-container {
+    border-color: rgba(238, 238, 238, 0);
+    background: rgb(238 238 238 / 0%);
+}
+.main-menu>ul>li {
+    margin: 0 10px;
+}
+li.menu-item.menu-item-cart>a>span.cart-count {
+    display: none;
+}
+.vigeo-menu-currency .selectron23-container[data-opened="0"] > span {
+    border: solid 0px transparent !important;
+    border-top: solid 0px !important;
+}
+.vigeo-menu-currency .selectron23-container[data-opened="1"] > span {
+    border: solid 0px transparent !important;
+    border-bottom: solid 0px !important;
+    margin-top: 0px !important;
+}
+.vigeo-menu-currency .selectron23-container[data-opened="1"] .selectron23-option[data-selected='1']{
+    background-color:#9F92BF00 !important;
+    color:#fff !important;
+}
+.vigeo-menu-currency .selectron23-container[data-opened="1"] selectron23-option{
+background-color:#9F92BFE5 !important;
+    color:#fff !important;
+}
+.vigeo-menu-currency .selectron23-container .selectron23-option[data-selected='1'] {
+    background: #9f92bf00 !important;
+}
+.vigeo-menu-currency .selectron23-container .selectron23-option{
+        position: relative;
+    overflow: hidden;
+    padding: 9px 3px 9px 5px;
+    cursor: pointer;
+    background: #9F92BFE5 !important;
+    margin-bottom: 1px !important;
+    /* border-bottom: solid 1px #ddd; */
+    transition: all 0.25s ease-in-out;
+    /* text-shadow: 0px 1px 0.5px #fff; */
+    color: #fff !important;
+    
+}
+.vigeo-menu-currency .selectron23-container .selectron23-option:nth-child(2){
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.vigeo-menu-currency .selectron23-container .selectron23-option:nth-child(3){
+     border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.vigeo-menu-currency .selectron23-container .selectron23-option:nth-child(2) .selectron23-option-title, 
+.vigeo-menu-currency .selectron23-container .selectron23-option:nth-child(3) .selectron23-option-title{
+    color:#fff !important;
+}
+.vigeo-menu-currency .selectron23-container > span:after {
+    content: "\f078";
+    position: absolute;
+    font-family: var(--icon-font);
+    margin-left: 5px;
+    top: -14px;
+    font-size: 0.8rem;
+    right: 0px;
+}
+.venue-help-message, .help_message {
+    background: #FAEEDA;
+    padding: 10px 20px;
+    border-radius: 8px;
+    display: flex;
+    gap: 14px;
+    align-items: start;
+}
+.vs-venue .vigeo-image img.w-100.wp-post-image {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.venue-help-message p, .help_message p {
+    font-family: Poppins;
+    font-weight: 400;
+    color: #2A153C;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-bottom: 0px;
+}
+.venue-help-message::before, .help_message::before {
+    content: "\f06a" !important;
+    font-family: 'Font Awesome 5 Pro';
+    color: #EF9F27;
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    margin-top: -3px;
+}
+label.ff_file_upload_holder {
+    border: 1px solid  #9F92BF;
+    opacity: 1;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: dashed;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+label.ff_file_upload_holder::before{
+    content:"Drag your image into this box";
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color:#2A153C;
+}
+.fluentform .ff-dropzone .ff_upload_btn.ff-btn {
+    background: #9F92BF !important;
+    border: 1px solid #9F92BF;
+    border-radius: 5px !important;
+    color: #fefefe !important;
+    display: block;
+    padding: 10px 15px;
+    text-align: center;
+    transition: all .2s ease;
+    width: 190px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;    
+}
+.char-count{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color:#EF9F27;
+padding:8px 8px;
+}
+/* Cart Total CSS */
+h2.h4.summary-title {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0%;
+}
+.cart_totals {
+    border: 1px solid #F9F6FF;
+    background: #F9F6FF;
+    border-radius: 8px;
+    padding: 10px 0px;
+}
+table.shop_table.shop_table_responsive.cart-order-summary {
+    border: 0px solid #fff;
+}
+.cart_totals th:first-child, .cart_totals td:first-child {
+    width: 45%;
+    background-color: #F9F6FF;
+    color: #545555;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    text-align: left;
+    border-bottom:1px solid #3D3D3D33;
+}
+.cart_totals th, .cart_totals td {
+    vertical-align: top;
+    padding: 20px 20px;
+    border: none;
+    border-bottom: 1px solid #3D3D3D33;
+    color: #545555;
+    width: 55%;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    text-align: right;
+}
+.cart_totals tr.order-total td {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    color: #2A153C;
+    border-bottom:0px solid #3D3D3D33;
+}
+.cart_totals .order-total td .amount {
+    color: #2A153C;
+    font-family: Poppins;
+font-weight: 600;
+font-size: 20px;
+line-height: 16px;
+letter-spacing: 0px;
+text-align: right;
+
+}
+.safe-note {
+    margin-top: 30px;
+}
+.safe-note p{
+    font-family: Lexend;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0px;
+color:#2A153C;
+text-align:center;
+}
+.safe-note p i {
+    color: #2A153C;
+    font-size: 16px;
+    margin-right: 5px;
+}
+.vigeo-alt-btn {
+    width: 100%;
+    background: #9F92BF;
+    border-radius: 5px;
+}
+.woocommerce-billing-fields {
+    background: #F9F6FF;
+    border-radius: 8px;
+    padding: 15px 15px;
+}
+span.woocommerce-input-wrapper input[type="text"],
+span.woocommerce-input-wrapper input[type="email"],
+span.woocommerce-input-wrapper input[type="tel"],
+span.woocommerce-input-wrapper select,
+span.woocommerce-input-wrapper textarea {
+    background: #ffffff;
+    border: 1px solid #F9F6FF;
+}
+/* Billing Form Layout */
+.woocommerce-billing-fields .row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -10px;
+}
+
+.woocommerce-billing-fields .col-lg-6,
+.woocommerce-billing-fields .col-12 {
+    padding: 0 10px;
+    margin-bottom: 15px;
+}
+
+.woocommerce-billing-fields .col-lg-6 {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+.woocommerce-billing-fields .col-12 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+/* Form Field Styles */
+.woocommerce-billing-fields .form-row {
+    padding: 0;
+    margin: 0;
+}
+
+.woocommerce-billing-fields .form-row .form-control {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.woocommerce-billing-fields .form-row .form-control:focus {
+    border-color: #007cba;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 124, 186, 0.2);
+}
+
+/* Labels */
+.woocommerce-billing-fields .form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Required field indicator */
+.woocommerce-billing-fields .required {
+    color: #e2401c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .woocommerce-billing-fields .col-lg-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+.woocommerce-checkout-payment ul li span.custom-checkbox input[type=radio] {
+    visibility: hidden;
+}
+input[type=radio]:checked~label::before {
+    border-color: #2A153C;
+    background-color:#2A153C;
+    color: var(--white-color);
+}
+.woocommerce-billing-fields .form-row {
+    padding: 0px 10px;
+    margin: 8px 0px;
+}
+/* Billing Actions - Save & Reset Buttons */
+.billing-actions {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: end;
+}
+
+.billing-actions .btn {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.billing-actions .btn i {
+    font-size: 14px;
+}
+
+/* Save Button */
+.billing-actions .btn-save {
+    background: #9F92BF;
+    color: #ffffff;
+}
+
+.billing-actions .btn-save:hover {
+    background: #2A153C;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px #2a153c4d;
+}
+
+.billing-actions .btn-save:active {
+    transform: translateY(0);
+}
+
+/* Reset Button */
+.billing-actions .btn-reset {
+    background: #f5f5f500;
+    color: #2A153C;
+    border: 1px solid #2A153C;
+    border-radius:8px;
+}
+
+.billing-actions .btn-reset:hover {
+    background: #2A153C;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color:#fff;
+}
+
+.billing-actions .btn-reset:active {
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .billing-actions {
+        flex-direction: column;
+    }
+    
+    .billing-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+/* End Cart Total CSS */
+/* Cart CSS */
+.vigeo-empty-content {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+}
+.vigeo-order-review {
+    border-radius: 8px;
+    padding: 8px 0px;
+    background: #F9F6FF;
+    text-align: left;
+    padding: 8px;
+}
+.checkout-ordertable th, .checkout-ordertable td {
+    border-bottom: 1px solid #33333333 !important;
+    vertical-align: middle;
+    color: #545555;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0px;
+}
+.checkout-ordertable tr.order-total th, .checkout-ordertable tr.order-total td{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 20px;
+line-height: 16px;
+letter-spacing: 0px;
+color:#2A153C;
+border-bottom:none !important;
+
+}
+.blog-meta.vigeo-meta a.vigeo-link-btn {
+    border: 1px solid #2A153C;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #2A153C;
+     transition: all 0.3s ease;
+}
+.blog-meta.vigeo-meta a.vigeo-link-btn:hover{
+     background-color: #2A153C;
+     border: 1px solid #2A153C;
+     color:#fff;
+}
+.vigeo-empty-icon {
+    max-width: 150px !important;
+}
+.checkout-progress {
+    width: 100%;
+    height: 120px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* =========================
+   Horizontal Line
+========================= */
+
+.checkout-progress .progress-line {
+    position: absolute;
+
+    top: 25px;
+    left: 9.75%;
+    right: 9.75%;
+
+    height: 1px;
+
+    background: #9F92BF;
+}
+
+
+/* =========================
+   Step
+========================= */
+
+.checkout-progress .progress-step {
+    position: absolute;
+    top: 0;
+
+    width: 43px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    z-index: 2;
+}
+
+
+/* Step positions */
+
+.checkout-progress .step-1 {
+    left: 7.6%;
+}
+
+.checkout-progress .step-2 {
+    left: calc(50% - 21.5px);
+}
+
+.checkout-progress .step-3 {
+    right: 7.6%;
+}
+
+
+/* =========================
+   Circle
+========================= */
+
+.checkout-progress .step-circle {
+    width: 43px;
+    height: 43px;
+
+    box-sizing: border-box;
+
+    border-radius: 50%;
+    border: 1px solid #9F92BF;
+
+    background: #FFFFFF;
+
+    color: #2A153C;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Poppins;
+font-weight: 600;
+font-size: 25px;
+line-height: 50px;
+letter-spacing: 0px;
+text-align: center;
+text-transform: uppercase;
+
+
+    position: relative;
+}
+
+
+/* Active Step */
+
+.checkout-progress .active .step-circle {
+    background: #9F92BF;
+    border-color: #9F92BF;
+    color: #FFFFFF;
+}
+
+
+/* =========================
+   Labels
+========================= */
+
+.checkout-progress .step-label {
+    position: absolute;
+    top: 67px;
+
+    color: #2A153C;
+
+   font-family: Poppins;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+
+
+    white-space: nowrap;
+}
+
+
+/* Label alignment */
+
+.checkout-progress .step-1 .step-label {
+    /* left: -7px; */
+}
+
+.checkout-progress .step-2 .step-label {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.checkout-progress .step-3 .step-label {
+    /* right: -7px; */
+}
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 768px) {
+
+    .checkout-progress {
+        height: 105px;
+    }
+
+    .checkout-progress .progress-line {
+        top: 21px;
+        left: 8%;
+        right: 8%;
+    }
+
+    .checkout-progress .progress-step {
+        width: 38px;
+    }
+
+    .checkout-progress .step-1 {
+        left: 6%;
+    }
+
+    .checkout-progress .step-2 {
+        left: calc(50% - 19px);
+    }
+
+    .checkout-progress .step-3 {
+        right: 6%;
+    }
+
+    .checkout-progress .step-circle {
+        width: 38px;
+        height: 38px;
+        font-size: 21px;
+    }
+
+    .checkout-progress .step-label {
+        top: 58px;
+        font-size: 18px;
+        line-height: 23px;
+    }
+
+    .checkout-progress .step-1 .step-label {
+        left: -5px;
+    }
+
+    .checkout-progress .step-3 .step-label {
+        right: -5px;
+    }
+}
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 480px) {
+
+    .checkout-progress {
+        height: 85px;
+    }
+
+    .checkout-progress .progress-line {
+        top: 17px;
+        left: 7%;
+        right: 7%;
+    }
+
+    .checkout-progress .progress-step {
+        width: 32px;
+    }
+
+    .checkout-progress .step-1 {
+        left: 4%;
+    }
+
+    .checkout-progress .step-2 {
+        left: calc(50% - 16px);
+    }
+
+    .checkout-progress .step-3 {
+        right: 4%;
+    }
+
+    .checkout-progress .step-circle {
+        width: 32px;
+        height: 32px;
+        font-size: 17px;
+    }
+
+    .checkout-progress .step-label {
+        top: 45px;
+        font-size: 13px;
+        line-height: 17px;
+    }
+
+    /* Allow labels to wrap */
+    .checkout-progress .step-1 .step-label {
+        width: 95px;
+        left: -31px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .checkout-progress .step-2 .step-label {
+        width: 100px;
+        white-space: normal;
+    }
+
+    .checkout-progress .step-3 .step-label {
+        width: 95px;
+        right: -31px;
+        text-align: center;
+        white-space: normal;
+    }
+}
+.cart_table {
+    border: 1px solid #F9F6FF;
+    margin-bottom: 45px;
+    background: #F9F6FF;
+    border-radius: 8px;
+}
+.cart_table td {
+    border: none;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--body-color);
+    padding: 20px 10px;
+    position: relative;
+    vertical-align: top;
+    line-height: 1;
+}
+.cart_table thead {
+    background-color: var(--theme-color);
+    display: none;
+}
+.cart_table .remove {
+    color: #2A153C;
+    font-size: 18px;
+}
+.cart_table .qty-btn {
+    font-size: 16px;
+    border: 1px solid var(--border-color);
+    background-color: transparent;
+    color: #2A153C;
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    font-weight: bold;
+}
+.cart_table .qty-btn i {
+    font-weight: bold;
+}
+.cart_table .qty-btn:hover {
+    background-color: #2A153C;
+    color: var(--white-color);
+    border-color: transparent;
+}
+.cart_table .qty-input {
+    width: max-content;
+    height: 40px;
+    width: 40px;
+    padding: 0 0 0 0;
+    font-size: 16px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    vertical-align: middle;
+    top: 0;
+    font-family: Lexend;
+    font-weight: 500;
+    color: #2A153C;
+    font-size: 22px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+}
+.cart-select-field-group {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.cart-select-field {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+.cart-select-btn {
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    font-size: 15px;
+    text-align: left;
+}
+
+.cart-select-btn .cart-text {
+    font-family: Poppins;
+    font-weight: 500;
+    color: #2A153C;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #545555;
+    width:100%;
+}
+.cart-select-btn .cart-text.selected {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+.cart-select-btn img {
+    width: 14px;
+    height: 14px;
+    transition: transform 0.2s ease;
+}
+
+.cart-select-field.is-open .cart-select-btn img {
+    transform: rotate(180deg);
+}
+
+
+/* Dropdown */
+
+.cart-select-dropdown {
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    right: 0;
+    z-index: 9999;
+
+    display: none;
+
+    padding: 8px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cart-select-field.is-open .cart-select-dropdown {
+    display: block;
+}
+
+
+/* Option */
+
+.cart-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+justify-content: space-between;
+    width: 100%;
+    padding: 12px;
+
+    cursor: pointer;
+    border-radius: 5px;
+
+    transition: background 0.2s ease;
+}
+
+.cart-option:hover {
+    background: #f5f5f5;
+}
+
+.cart-option input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.cart-option .room-type-price span.woocommerce-Price-currencySymbol {
+    font-size: 18px;
+}
+.cart-option .room-type-name{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 23px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color:#545555;
+}
+.cart-option .room-type-price{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 23px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color:#2A153C;
+}
+
+/* Selected option */
+
+.cart-option:has(input[type="radio"]:checked) {
+    background: #f5f5f5;
+    font-weight: 600;
+}
+
+.select_packages {
+    background: #9F92BF;
+    padding: 10px 10px;
+    border-radius: 10px;
+}
+.select_packages h5 {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #fff;
+    margin-bottom: 0px;
+}
+.select_packages h5 span {
+    background: #2A153C;
+    border: 4px solid #2A153C;
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 20px;
+    margin: 0px 5px;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: capitalize;
+}
+.cart_table .cart-productname {
+    color: #2A153C;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+button.cart-select-btn {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    color: #545555;
+}
+.vigeo-cart-price span.woocommerce-Price-amount.amount {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 30px;
+    line-height: 24px;
+    letter-spacing: 0%;
+}
+.vigeo-cart-price div{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+color:#3D3D3D;
+
+}
+.cart-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0px;
+    margin-top:8px;
+}
+.cart-meta a {
+    font-family: Poppins;
+    font-weight: 400;
+    color: #545555;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+.cart-meta  a img {
+    height: 18px;
+    margin-right: 5px;
+    margin-top: -3px;
+}
+.vigeo-cart-price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 12px 0px;
+}
+.additional-services {
+    width: 100%;
+}
+
+.additional-services-title {
+    margin: 0 0 14px;
+    color: #2A153C;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+.additional-service-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.additional-service-item {
+    min-height: 50px;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 8px;
+    transition: 0.2s ease;
+    width: 100%;
+}
+
+
+.service-name {
+    flex: 1;
+
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 16px;
+letter-spacing: 0px;
+color:#545555;
+    text-align:left;
+}
+
+.service-price {
+    width: 150px;
+text-align:left;
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 16px;
+letter-spacing: 0px;
+color:#545555;
+}
+
+.service-add-btn {
+    margin: 0;
+    padding: 0;
+
+    cursor: pointer;
+}
+
+.service-action {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 3px;
+
+    font-family: Poppins;
+font-weight: 500;
+font-size: 16px;
+line-height: 16px;
+letter-spacing: 0px;
+color:#2A153C;
+
+    transition: 0.2s ease;
+}
+
+.add-icon {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* Checked state */
+.additional-service-item.is-checked {
+    background: #9f92bf9e;
+}
+
+.additional-service-item.is-checked .service-action {
+    color: #d92427;
+}
+
+.additional-service-item.is-checked .add-icon {
+    font-size: 0;
+}
+
+.additional-service-item.is-checked .add-icon::after {
+    content: "×";
+    font-size: 18px;
+}
+.cart_table .cart-productimage img {
+    transform: scale(1);
+    transition: all ease 0.4s;
+    border-radius: 8px;
+}
+.vigeo-update_cart {
+    padding:17px 10px;
+}
+.wc-proceed-to-checkout.vigeo-proceed-to-checkout a, button.vigeo-update_cart {
+    background: #2A153C;
+    border-radius: 5px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #fefefe;
+    border:1px solid #2A153C;
+}
+.wc-proceed-to-checkout.vigeo-proceed-to-checkout a:hover , button.vigeo-update_cart:hover{
+    background:#9F92BF;
+    color:#fff;
+    border:1px solid #9F92BF;
+}
+/* Cart CSS End */
+.menu-style1>ul>li>a {
+    padding: 20px 0;
+}
+.text-white p {
+    margin: 0 0 18px 0;
+    color: #fff;
+    line-height: 1.63;
+}
+.faq-border-bottom-white .accordion-style1 .accordion-item {
+    background: #ffffff00;
+    border-color:#fff;
+}
+.faq-border-bottom-white  .accordion-style1 .accordion-button:after{
+color:#fff;
+}
+.faq-border-bottom-white .accordion-style1 .accordion-button{
+    color:#fff;
+}
+.faq-border-bottom-white .accordion-style1 .accordion-body p{
+    color:#fff;
+}
+.single-banner-wrap .vigeo-banner-overlay {
+    background: linear-gradient(359.27deg, #2A153C 0.63%, rgba(0, 0, 0, 0) 70.57%);
+}
+.faq-border-bottom-white 
+.single-banner-no-bg-color .vigeo-banner-overlay {
+    background: none;
+}
+input[type=radio] {
+    visibility: visible;
+    opacity: 1;
+    display: inline-block;
+    vertical-align: middle;
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    accent-color:#2A153C;
+}
+.vigeo-option input[type=checkbox] {
+  visibility: hidden;
+  opacity: 0;
+  display: inline-block;
+  vertical-align: middle;
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+.vigeo-destination-wrapper .vigeo-destination-body .hide-in-destination{
+/* display:none; */
+}
+.price del {
+    text-decoration: line-through !important;
+}
+
+.price del .woocommerce-Price-amount {
+    text-decoration: inherit !important;
+    opacity:0.5;
+}
+.text-white p{
+    color:#fff;
+}
+.main-menu ul.sub-menu, .main-menu ul.mega-menu {
+    position: absolute;
+    text-align: left;
+    top: 100%;
+    left: 0;
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0);
+    visibility: hidden;
+    min-width: 190px;
+    width: max-content;
+    padding: 0px;
+    left: -14px;
+    margin-top: 50px;
+    opacity: 0;
+    z-index: -1;
+    border-bottom: 0px solid var(--theme-color);
+    box-shadow: none;
+    transform-origin: top center;
+    transition: margin-top 0.4s ease-in-out 0s, visibility 0.4s ease-in-out 0s, opacity 0.4s ease-in-out 0s, z-index 0s;
+    background: #9F92BFE5;
+    border-radius: 5px;
+}
+.main-menu ul.sub-menu li {
+    display: block;
+    margin: 0 0;
+    padding: 0px 0px;
+    border-bottom: 0.5px solid #FFFFFF;
+    transition: all ease 0.4s;
+}
+.main-menu ul.sub-menu li:hover {
+    background: #2A153C;
+    z-index: 1;
+}
+.main-menu ul.sub-menu li:first-child:hover{
+    border-radius:5px 5px 0px 0px;
+}
+.main-menu ul.sub-menu li:last-child:hover{
+    border-radius:0px 0px 5px 5px;
+}
+.main-menu ul li ul.sub-menu li a {
+    color: #ffffff;
+    padding: 12px 8px;
+}
+.main-menu ul.sub-menu li:last-child{
+border-bottom: 0px solid #FFFFFF
+}
+.main-menu ul li ul.sub-menu li a {
+    color: #fff;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+.main-menu ul.sub-menu:before {
+    content: "";
+    position: absolute;
+    left: 34px;
+    top: 30px;
+    width: 1px;
+    background-color: var(--border-color);
+    height: calc(100% - 65px);
+    display:none;
+    visibility: hidden;
+}
+.main-menu ul.sub-menu li a:before {
+   
+    display: none;
+    visibility: hidden;
+   
+}
+.vigeo-default-list h1, .vigeo-default-list h2, .vigeo-default-list h3, .vigeo-default-list h4, .vigeo-default-list h5, .vigeo-default-list h6 {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 28px;
+    line-height: 54px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    margin-bottom:0px;
+}
+.vigeo-default-list ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom:40px;
+}
+.vigeo-default-list ul li {
+     position: relative;
+    padding-left: 34px;
+    margin-bottom: 12px;
+
+    font-family: Poppins;
+    font-weight: 400;
+    color: #545555;
+    font-size: 18px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+.vigeo-default-list ul li::before {
+    /* content: "";
+    position: absolute;
+    left: 0;
+    top: -2px;
+    width: 30px;
+    height: 30px;
+    background: url("./assets/images/icon-circle-mark.svg") no-repeat center; 
+    background-size: contain;*/
+}
+.vigeo-default-list ul li::before {
+    content: "\f058";
+    position: absolute;
+    left: 0;
+    top: -1px;
+    width: 28px;
+    height: 28px;
+    background-size: contain;
+    vertical-align: middle;
+    align-items: center;
+    font-family: "Font Awesome 5 Pro";
+    color:#4BAE4F;
+    font-size:22px;
+}
+.vigeo-default-list p{
+    font-family: Poppins;
+    font-weight: 400;
+    color: #545555;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+}
+
+.fluent_form_9 .ff-el-form-control {
+    background-clip: padding-box;
+    background-image: none;
+    border: 0px solid var(--fluentform-border-color);
+    border-radius: 4px;
+    color: #2A153C;
+    line-height: 1;
+    margin-bottom: 0;
+    max-width: 100%;
+    padding: 12px 15px;
+    transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+    height: 50px;
+}
+form.fluent_form_4 .wpf_has_custom_css.ff-btn-submit {
+    margin-bottom: 11px !important;
+}
+.fluent_form_9  .ff-el-input--label label {
+    display: inline-block;
+    margin-bottom: 0;
+    font-family: Poppins;
+    font-weight: 400;
+    color: #545555;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+.vigeo-form-title h4 {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 35px;
+    text-align:center;
+    line-height: 45px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+/* DatePickerCSS */
+.flatpickr-day.endRange, .flatpickr-day.endRange.inRange, .flatpickr-day.endRange.nextMonthDay, .flatpickr-day.endRange.prevMonthDay, .flatpickr-day.endRange:focus, .flatpickr-day.endRange:hover, .flatpickr-day.selected, .flatpickr-day.selected.inRange, .flatpickr-day.selected.nextMonthDay, .flatpickr-day.selected.prevMonthDay, .flatpickr-day.selected:focus, .flatpickr-day.selected:hover, .flatpickr-day.startRange, .flatpickr-day.startRange.inRange, .flatpickr-day.startRange.nextMonthDay, .flatpickr-day.startRange.prevMonthDay, .flatpickr-day.startRange:focus, .flatpickr-day.startRange:hover {
+    background: #2A153C  !important;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    color: #fff  !important;
+    border-color: #2A153C  !important;
+}
+.flatpickr-day {
+  
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:#2A153C  !important;
+}
+span.flatpickr-weekday {
+   
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 3%;
+    text-transform: uppercase;
+    color: #545555 !important;
+}
+.flatpickr-months {
+    border-bottom: 1px solid #2A153C  !important;
+    margin:5px 10px;
+}
+.vigeo-submit-btn, .vigeo-default-btn {
+    background: #9F92BF  !important;
+    color: #ffffff  !important;
+    font-family: "Poppins", Sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: capitalize;
+    background-color: rgba(159, 146, 191, 1)  !important;
+    border-radius: 5px 5px 5px 5px;
+    padding:11px 35px 11px 35px;
+    border:1px solid #9F92BF;
+    
+   
+}
+.vigeo-submit-btn:hover, .vigeo-default-btn:hover{
+    background:#2A153C !important;
+}
+.vigeo-submit-btn{
+     width:100%;
+}
+.vs-btn.style7.vigeo-submit-btn, .vigeo-default-btn.vs-btn.style7{
+padding:15px 34px;
+}
+.fluentform .ff-el-group {
+    margin-bottom: 10px;
+}
+.vigeo_main_slide.ls-v6 .ls-bottom-slidebuttons a {
+    border-radius: 0px !important;
+    border: 1px solid rgba(217, 217, 217, 1) !important;
+    background-color: rgba(217, 217, 217, 1) !important;
+    width: 35px !important;
+    height: 3px !important;
+}
+.vigeo_main_slide.ls-v6 .ls-bottom-slidebuttons a, .vigeo_main_slide.ls-v6 .ls-nav-sides {
+    margin: 0 5px;
+    width: 34px !important;
+    
+}
+.vigeo_main_slide.ls-v6 .ls-bottom-slidebuttons a.ls-nav-active {
+    background-color: rgba(159, 146, 191, 1) !important;
+    border:1px solid rgba(159, 146, 191, 1) !important;
+    border-radius: 0px !important;
+}
+.vigeo_main_slide.ls-v6 .ls-bottom-slidebuttons a:hover {
+    border: 1px solid rgba(217, 217, 217, 1) !important;
+}
+.vigeo_main_slide.ls-v6 .ls-bottom-nav-wrapper {
+    top: -30px;
+    float: right;
+}
+.header-wrapper, .vs-header {
+    position: relative;
+    z-index: 41;
+    border: 1px solid #545555;
+}
+.menu-style1 > ul > li > a {
+    color: #545555;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Poppins';
+    text-transform: capitalize;
+}
+.menu-style1 > ul > li.vigeo-get-in-touch > a {
+    color: #9F92BF;
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.menu-style1 > ul > li.current-menu-item > a {
+    /* color: #9f92bf; */
+    color:#2A153C;
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.page-template-page-home .space, .page-template-page-home .space-top {
+    padding-top: 0px;
+}
+.menu-style1 > ul > li > a.vigeo-btn {
+    background: #9F92BF;
+    border-radius: 5px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+    padding: 15px 25px;
+    color: #ffffff;
+}
+.menu-style1 > ul > li > a.vigeo-btn:hover {
+    color: #ffffff;
+}
+.header-btns.vigeo {
+    visibility: hidden;
+    display: none;
+}
+a.vigeo-cart img {
+    max-height: 38px;
+}
+.vigeo-cart .badge {
+    position: absolute;
+    width: -webkit-fit-content;
+    width: -moz-fit-content;
+    width: fit-content;
+    display: inline-block;
+    text-align: center;
+    background-color: #9F92BF;
+    color: var(--white-color);
+    padding: 0.35em 0.55em;
+    border-radius: 50%;
+    font-family: 'Poppins';
+    font-size: 10px;
+}
+footer {
+    background-color: #2A153C;
+}
+.vigeo_inquiry_footer_form .fluentform .ff-el-is-error .text-danger {
+
+    position: absolute;
+}
+.vigeo_request_a_consultation_slide select, .vigeo_request_a_consultation_slide .form-control, .vigeo_request_a_consultation_slide .form-select, .vigeo_request_a_consultation_slide textarea, .vigeo_request_a_consultation_slide input {
+    height: 41.6px;
+    padding: 0 45px 0 30px;
+    border: 1px solid var(--border-color);
+    color: var(--body-color);
+    background-color: var(--body-bg);
+    border-radius: 9999px;
+    border-radius: 0;
+    font-size: 16px;
+    width: 100%;
+}
+.vigeo_request_a_consultation_slide .ff-default .ff-el-input--label label {
+    
+    color: rgba(84, 85, 85, 1);
+}
+.vigeo_request_a_consultation_slide  form.fluent_form_4 .wpf_has_custom_css.ff-btn-submit:hover {
+    background-color: rgba(159, 146, 191, 1);
+    border-color: rgba(159, 146, 191, 1);
+    color: #fff;
+    min-width: 100%;
+}
+.vigeo_request_a_consultation_slide .ff-errors-in-stack .error {
+   
+    display: inline-block;
+}
+.vigeo_request_a_consultation_slide .error-text{
+  color: rgba(84, 85, 85, 1);
+  font-size:14px;
+}
+.vigeo_request_a_consultation_slide .ff-errors-in-stack {
+    margin-top: 0px;
+}
+.vs-btn:after, .vs-btn:before {
+   
+    background-color: #2a153c;
+    border-radius: 5px 5px 5px 5px;
+}
+.img-box10 .img-1 {
+    margin-right: -295px;
+    margin-top: 100px;
+    z-index: 9;
+}
+.vs-blog-layout2.vigeo-blog-layout .vs-blog.vigeo-reteat {
+    
+    background-color: rgba(255, 255, 255, 1);
+    box-shadow: 0px 24px 64px 0px rgba(92, 96, 171, 0.1);
+}
+.vs-blog-layout2.vigeo-blog-layout .blog-title.vigeo-blog-title, .vigeo-blog-title{
+    font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 22px;
+line-height: 32px;
+letter-spacing: 0%;
+text-transform: capitalize;
+color:rgba(42, 21, 60, 1);
+}
+.vs-blog-layout2.vigeo-blog-layout .blog-title.vigeo-blog-title a, .vigeo-blog-title a{
+    color:rgba(42, 21, 60, 1);
+}
+.vs-blog-layout2.vigeo-blog-layout  .blog-text.vigeo-blog-text, .vigeo-blog-text {
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: rgba(84, 85, 85, 1);
+line-height: 28px;
+letter-spacing: 0%;
+
+}
+.vs-blog-layout2.vigeo-blog-layout  .blog-text.vigeo-blog-text a, .vigeo-blog-text  a{
+    color: rgba(84, 85, 85, 1);
+}
+.blog-meta.vigeo-meta span.price-label{
+    font-family: Poppins;
+font-weight: 400;
+font-size: 14px;
+color:rgba(84, 85, 85, 1);
+line-height: 28px;
+letter-spacing: 0%;
+text-align: right;
+text-transform: capitalize;
+padding-right: 0px;
+    margin-right: 0px;
+
+}
+.blog-meta.vigeo-meta span, .blog-meta.vigeo-meta a {
+    display: inline-block;
+    text-transform: capitalize;
+    font-size: 14px;
+    position: relative;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+   color:rgba(84, 85, 85, 1);
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+.blog-meta.vigeo-meta span.price span{
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: right;
+    text-transform: capitalize;
+    color:rgba(42, 21, 60, 1);
+}
+.vs-blog-layout2.vigeo-blog-layout .blog-meta.vigeo-meta {
+    border-top: 1px solid rgba(159, 146, 191, 1);
+    padding-top: 18px;
+    margin-top: 0px;
+}
+.blog-content.vigeo-blog-content{
+    position:relative;
+}
+.blog-content.vigeo-blog-content a.vigeo-date {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0px 4px 4px rgba(101, 91, 140, 0.15);
+    background: #fff;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    color: #545555;
+    border-radius: 80px;
+    padding: 6px 15px;
+    text-align: center;
+    white-space: nowrap;
+}
+img.meta-icon {
+    margin-right: 5px;
+    margin-top: -3px;
+}
+.slick-dots button {
+    font-size: 0;
+    padding: 0;
+    background-color: rgba(217, 217, 217, 1);
+    width: 45px;
+    height: 8px;
+    line-height: 0;
+    border: 3px solid rgba(217, 217, 217, 1);
+    background-color: rgba(217, 217, 217, 1);
+    transition: all ease 0.4s;
+    position: relative;
+    border-radius: 8px;
+}
+.slick-dots button:hover, .slick-dots .slick-active button {
+    background-color: rgba(159, 146, 191, 1);
+    border-color: rgba(159, 146, 191, 1);
+    border-radius: 8px;
+}
+.vigeo-about-count-box .about-image-box4 .small-img1 {
+    max-width: 365px;
+    /* height: 160px; */
+    display: inline-block;
+    padding: 0px;
+    background-color: transparent;
+    position: absolute;
+    left: 20px;
+    bottom: -450px;
+    z-index: 2;
+    border-radius: 0px;
+}
+/* Venue Css */
+.vigeo-image{
+position:relative;
+}
+span.vigeo-featured {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #F9F6FF;
+    z-index: 9;
+    padding: 4px 8px;
+    border-radius: 25px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 13.88px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+    color: #2A153C;
+    vertical-align: middle;
+}
+.vigeo-content{
+    position:relative;
+    padding: 25px 30px;
+    padding-bottom: 15px;
+}
+.vs-venue {
+    box-shadow: 0px 9px 58px 0px #5C60AB1A;
+    /* background: #fff; */
+}
+.venue-meta {
+    border-top: 1px solid #9F92BF;
+    padding-top: 18px;
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.vigeo-a-text{
+        display: inline-block;
+    text-transform: capitalize;
+    font-size: 14px;
+    position: relative;
+    font-family: Poppins;
+    font-weight: 400;
+    font-style: Regular;
+    color: rgba(84, 85, 85, 1);
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+.vigeo-outline-btn{
+border: 1px solid #2A153C;
+font-family: Poppins;
+font-weight: 400;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color:#2A153C;
+border-radius: 5px;
+    padding: 9px 23px;
+}
+.vigeo-outline-btn:hover {
+    background: #2a153c;
+    color: #fff;
+}
+.vigeo-rate {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 28px;
+    color: #545555;
+    border-radius: 80px;
+    padding: 2px 13px;
+    text-align: center;
+    white-space: nowrap;
+    box-shadow: 0px 4px 4px 0px #655B8C26 !important;
+}
+.vigeo-rate i.fas {
+    color: #FBBC05;
+    font-size: 17px;
+}
+.row>.slick-list {
+    padding-bottom: 30px;
+}
+/* About Count Css */
+.vigeo-about-count-box .about-image-box4 .big-img {
+    max-width: 335px;
+    /* height: 160px; */
+    /* display: inline-block; */
+    padding: 9px;
+    background-color: var(--white-color);
+    position: absolute;
+    right: 0;
+    top: 0px;
+    z-index: 2;
+    border-radius: 0px;
+}
+
+.vigeo-about-count-box .about-image-box4 .experance-box .box-content.bg-theme{
+    
+    background-color: transparent !important;
+    /* top: 0; */
+}
+
+.vigeo-about-count-box .about-image-box4 .experance-box {
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.vigeo-about-count-box .about-image-box4 .experance-box .sec-title-style1 {
+    margin-top: -10px;
+    margin-bottom: 5px;
+    font-family: Oooh Baby;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 54px;
+    letter-spacing: 0%;
+}
+.vigeo-about-count-box .about-image-box4 .experance-box .sec-title-style1.text-white,
+.vigeo-about-count-box .about-image-box4 .experance-box p.text-md.text-white {
+    
+    color: rgba(108, 113, 139, 1) !important;
+}
+.vigeo-about-count-box .about-image-box4 .experance-box p.text-md{
+font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 21px;
+letter-spacing: 0%;
+display:inline-block;
+max-width: 110px;
+    margin-left: 10px;
+}
+
+
+.vigeo-about-count-box .about-image-box4 .small-img1 img {
+    border-radius: 0px;
+}
+.title-area .sub-title, .sec-subtitle2, .sec-subtitle {
+    display: block;
+    margin-top: -0.1em;
+    margin-bottom: 18px;
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+
+
+.sec-title3 {
+    margin-top: -0.22em;
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 40px;
+    line-height: 54px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+p.desc {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    color: #2A153C;
+    margin-bottom:0px;
+}
+.sign-up-newsletter .sec-title4 {
+    margin-top: -0.13em;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 54px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #fff;
+}
+
+.sign-up-newsletter .sec-description {
+    font-family: Poppins;
+    font-weight: 400;
+    color: #fff;
+    font-size: 20px;
+    line-height: 26px;
+    letter-spacing: 0%;
+}
+//Get In Touch
+.fluentform .ff-step-titles {
+    counter-reset: step;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    padding: 0;
+    position: relative;
+    table-layout: fixed;
+    text-align: center;
+    width: 100%;
+    justify-content: space-around;
+    border-radius:5px 5px 0px 0px;
+}
+.fluentform .ff-step-titles li {
+    color: #fff;
+    display: table-cell;
+    font-size: 12px;
+    list-style-type: none;
+    padding: 25px 20px;
+    position: relative;
+    /* vertical-align: top; */
+    width: auto;
+    background: #9F92BF80;
+    border: 1px solid #9F92BF80;
+    text-align: left;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.fluentform .ff-step-titles li:first-child{
+    border-radius:5px 0px 0px 0px;
+}
+.fluentform .ff-step-titles li:last-child{
+    border-radius:0px 5px 0px 0px;
+}
+.fluentform .ff-step-titles li.ff_active, .fluentform .ff-step-titles li.ff_completed {
+    color: white;
+    background: #9F92BF;
+    border:2px solid #9F92BF;
+    border-bottom: 2px solid #2A153C;
+}
+.fluentform .ff-step-titles li:before {
+    background: #2A153CCC;
+    border: 1px solid #2A153CCC;
+    border-radius: 3px;
+    color: #fff;
+    content: counter(step);
+    counter-increment: step;
+    display: inline-block;
+    margin: auto 10px;
+    position: relative;
+    vertical-align: middle;
+    width: 30px;
+    height: 30px;
+    z-index: 10;
+    line-height: 28px;
+    border-radius: 50%;
+    text-align: center;
+}
+.fluentform .ff-step-titles li.ff_active:before, .fluentform .ff-step-titles li.ff_completed:before {
+    background: #2A153C;
+    border: 1px solid #2A153C;
+    color: #fff;
+}
+.fluentform .ff-step-titles li:after {
+    background: #000;
+    content: "";
+    height: 2px;
+    left: -50%;
+    position: absolute;
+    top: 9px;
+    width: 100%;
+    z-index: 1;
+    display:none;
+}
+.vigeo-step-body  .ff-el-input--label label {
+    color: #2A153C;
+   margin-bottom:35px;
+    display: inline-block;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+
+.fluentform .ff-el-group.vigeo-hr-1 {
+    border: 1px solid #E0E0E0;
+    margin-bottom: 45px;
+}
+.fluentform .ff-el-group.vigeo-hr-2 {
+    border: 1px solid #E0E0E0;
+    margin-bottom: 45px;
+    margin-top:45px;
+}
+.fluent_form_8 .ff-step-container {
+    background: #F9F6FF;
+    border-radius: 8px;
+}
+.vigeo-step-body {
+    padding: 20px 50px;
+}
+.vigeo-hr {
+    border: 1px solid #2A153C;
+    margin-top: 45px;
+}
+.vigeo-step-body .step-nav button.ff-btn-next , .fluent_form_8 .ff-el-group .ff-btn-submit{
+    background: #9F92BF !important;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    border: 1px solid #9F92BF !important;
+    padding: 15px 25px;
+    border-radius: 5px;
+    text-align: center;
+    float: none !important;
+    margin: 0 auto;
+    display: block;
+    min-width: 180px;
+}
+.fluent_form_8 .step-nav .ff-btn-prev {
+    background: #9f92bf00 !important;
+    color:#2A153C;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+    border: 1px solid #9F92BF !important;
+    padding: 15px 25px;
+    border-radius: 5px;
+    text-align: center;
+    float: none !important;
+    margin: 0 auto;
+    display: block;
+    min-width: 180px;
+}
+.fluent_form_8 .step-nav .ff-btn-prev:hover{
+    color:#fff;
+    background:#9F92BF !important;
+}
+    
+.vigeo-label-title p{
+color: #2A153C;
+    display: inline-block;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.vigeo-step-title h4, .vigeo-step-title * {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+}
+.vigeo-step-body .ff-el-input--content span {
+    font-family: Poppins;
+    font-weight: 400;
+    color:#545555;
+    font-size: 20px;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+}
+.vigeo-step-body  .ff-el-group select, .vigeo-step-body select.ff-el-form-control:not([size]):not([multiple]) , .vigeo-step-body input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=image]):not([type=file]) {
+    height: 50px;
+    border-style:none;
+}
+.vigeo-step-body  input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=image]):not([type=file]), .vigeo-step-body .fluentform-widget-wrapper .ff-el-group textarea, 
+.vigeo-step-body .ff-el-group select, 
+.vigeo-step-body  .ff-el-group .select2-container--default .select2-selection--multiple {
+    border-radius: 4px 4px 4px 4px;
+}
+.vigeo-step-body input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=image]):not([type=file]),
+.vigeo-step-body .ff-el-group textarea, 
+.vigeo-step-body  .ff-el-group select {
+    text-align: left;
+    color:#2a153c;
+    padding: 10px 10px 10px 10px;
+}
+.vigeo-step-body input:not([type=radio]):not([type=checkbox]):not([type=submit]):not([type=button]):not([type=image]):not([type=file]):not(.select2-search__field), 
+.vigeo-step-body .ff-el-group textarea, .vigeo-step-body .ff-el-group select, 
+.vigeo-step-body .ff-el-group .select2-container--default .select2-selection--multiple {
+    background-color: var( --e-global-color-dc54f0b );
+}
+.vigeo-step-body .ff-default .ff-el-form-control:focus {
+    background-color: #fff;
+    border-color: transprant !important;
+    color: var(--fluentform-secondary);
+    outline: none;
+}
+
+.vigeo-step-body  .ff-el-form-control {
+    background-clip: padding-box;
+    background-image: none;
+    border: 1px solid #fff;
+    border-radius: 8px !important;
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+color:#545555;
+
+    margin-bottom: 0;
+    max-width: 100%;
+    padding: 11px 15px;
+    transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+.fluent_form_8 .ff-step-t-container {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+div#fluentform_8_success {
+    border: none;
+    text-align: center;
+    box-shadow:none;
+}
+.get-in-touch-banner .vigeo-banner-overlay,
+.get-in-touch-banner .container.z-index-common ,
+.get-in-touch-banner  .vigeo-banner-wrapper.breadcumb-wrapper.background-image {
+    display:none;
+    visibility: hidden;
+}
+@media (min-width: 768px) {
+    .fluent_form_8 .ff-t-cell:last-of-type {
+        flex-grow: inherit !important;
+        padding-right: 0;
+    }
+}
+.vigeo-gallery .gallery {
+    margin-bottom: 0px;
+    width: 100%;
+}
+
+/* Retreat Detail CSs */
+.vigeo-default-btn.vs-btn.style7 {
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    text-transform: capitalize;
+}
+.retreat-detail-wrap {
+    margin-bottom: 5px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+.retreat-detail-wrap a {
+    color: #fff;
+    font-family: Poppins;
+font-weight: 600;
+font-size: 17px;
+line-height: 150%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+
+.vs-btn:after, .vs-btn:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: #2A153C;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    transition: all ease 0.4s;
+    opacity: 0;
+    visibility: hidden;
+}
+.vs-btn:hover:before, .vs-btn:hover:after {
+    height: 100%;
+    opacity: 1;
+    visibility: visible;
+}
+/* Chrome, Edge, Safari */
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;}
+
+/* Firefox */
+input::-moz-placeholder,
+textarea::-moz-placeholder {
+    opacity: 1;
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+
+/* Older Microsoft browsers */
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+}
+
+input::-ms-input-placeholder,
+textarea::-ms-input-placeholder {
+    font-family: Poppins;
+font-weight: 400;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+
+/* Vigeo Venue Submit Form CSS */
+.enquire-submit-btn{
+    background-color: #9f92bf;
+    color: #ffffff !important;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #9f92bf;
+    border-radius: 0px 0px 0px 0px;
+    padding: 11px 11px 11px 11px;
+    display:block;
+    width:100%;
+}
+.enquire-submit-btn:hover{
+background:#2A153C;
+border-color:#2A153C;
+color:#fff;
+transition: all ease 0.4s;
+}
+.venue-list-select{
+    background: #9F92BF40;
+border: 1px solid #2A153C !important;
+}
+.vigeo-venu-rate i {
+    color: #FBBC05;
+}
+.vigeo-sub-heading{
+    font-family: Poppins;
+font-weight: 600;
+color:#fff;
+font-size: 17px;
+line-height: 150%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+.ff-default textarea {
+    min-height: auto;
+}
+.fluent_form_10 .ff-btn-secondary:not(.ff_btn_no_style) {
+    background-color: #9F92BF;
+    border-width: 1px;
+    border-color: #9F92BF;
+    color: #fff;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    border-radius: 5px;
+    padding: 15px 25px;
+    height: 55px;
+}
+.fluent_form_10 button.ff-btn.ff-btn-prev.ff-btn-secondary {
+    font-family: Lexend;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #545555;
+    background: transparent;
+    border: 0px solid;
+}
+.fluent_form_10 button.ff-btn.ff-btn-prev.ff-btn-secondary::before {
+    content: "\f104";
+    font-family: "Font awesome 5 Pro";
+    margin-right: 5px;
+    font-size: 16px;
+}
+.fluent_form_10 .ff-btn-secondary:not(.ff_btn_no_style):focus, .fluent_form_10 .ff-btn-secondary:not(.ff_btn_no_style):hover {
+    background-color: #2a153c;
+    border-color: #2a153c;
+    color: #fff;
+}
+.save_progress_button {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0%;
+    text-decoration-thickness: 0%;
+    text-decoration-skip-ink: auto;
+    color: #545555;
+    border: 0px solid;
+    background: #ffffff00;
+}
+.venue-submit-title h1,.venue-submit-title h2,.venue-submit-title h3,.venue-submit-title h4,.venue-submit-title h5,.venue-submit-title h6 {
+    font-family: Poppins;
+    font-weight: 600;
+    color: #2A153C;
+    font-size: 40px;
+    line-height: 80px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+}
+.fluent-form-widget-step-header-yes .fluent_form_10 .ff-step-header .ff-el-progress-status, 
+.fluent-form-widget-step-progressbar-yes .fluent_form_10 .ff-el-progress {
+    display: block;
+    font-family: Poppins;
+    font-weight: 500;
+    color: #2A153C;
+    font-size: 24px;
+    margin-bottom: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+}
+.fluentform .fluent_form_10 .ff-el-progress {
+    background-color: #9F92BF;
+    border-radius: .25rem;
+    font-size: .75rem;
+    height: 0.3rem;
+    line-height: 1.2rem;
+    overflow: hidden;
+}
+.fluentform .fluent_form_10 .ff-el-progress-bar {
+    background-color: #2A153C;
+    color: #fff;
+    height: inherit;
+    text-align: right;
+    transition: width .3s;
+    width: 0;
+}
+.fluentform .fluent_form_10 .ff-el-progress-bar span {
+    display:none;
+    padding: 0 5px 0 0;
+}
+.fluent_form_10 input[type=checkbox] {
+  visibility: visible;
+  opacity: 1;
+  display: inline-block;
+  vertical-align: middle;
+}
+.fluentform-widget-custom-radio-checkbox .fluent_form_10 input[type=checkbox]:checked:after, 
+.fluentform-widget-custom-radio-checkbox .fluent_form_10 input[type=radio]:checked:after {
+    background: #999;
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3E%3C/svg%3E");
+    background-position: 50%;
+    background-repeat: no-repeat;
+    background-size: 12px;
+}
+
+/* =========================================
+   FIX: Fluent Form appearing behind next layout
+   Keep existing CSS - ADD ONLY
+========================================= */
+
+/* Make the whole banner a higher stacking layer */
+.single-venue .vigeo-banner-wrapper.breadcumb-wrapper.background-image {
+    position: relative;
+    z-index: 10;
+    overflow: visible !important;
+    max-height:506px;
+}
+
+/* Keep overlay behind the banner content */
+.single-venue .vigeo-banner-overlay {
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Banner content above overlay */
+.single-venue .vigeo-banner-row {
+    position: relative;
+    z-index: 20;
+    overflow: visible !important;
+}
+
+/* Right column / Fluent Form */
+.single-venue .vigeo-banner-right {
+    position: relative;
+    z-index: 9999 !important;
+    overflow: visible !important;
+    background:rgba(255, 255, 255, 0);
+    backdrop-filter: blur(0px);
+    box-shadow: 0 0px 0px rgba(0, 0, 0, 0);
+    padding:0px;
+}
+
+/* Fluent Form itself */
+.single-venue .vigeo-banner-right .fluentform,
+.single-venue .vigeo-banner-right .fluentform_wrapper {
+    position: relative;
+    z-index: 99999 !important;
+    overflow: visible !important;
+}
+
+/* Fluent Form fields */
+.single-venue .vigeo-banner-right .ff-el-group,
+.single-venue .vigeo-banner-right .ff-el-input--content {
+    position: relative;
+    z-index: 100;
+}
+
+/* Flatpickr date picker */
+.single-venue .vigeo-banner-right .flatpickr-calendar {
+    z-index: 999999 !important;
+}
+
+/* Select2 dropdown, if Fluent Form uses Select2 */
+.single-venue .vigeo-banner-right .select2-container,
+.single-venue .vigeo-banner-right .select2-dropdown {
+    z-index: 999999 !important;
+}
+
+/* Prevent following sections from covering the banner */
+.single-venue .vigeo-banner-wrapper + * {
+    position: relative;
+    z-index: 1;
+}
+
+.retreat-list-include ul li:has(> strong)::before,
+.retreat-list-exclude ul li:has(> strong)::before {
+  content: none;
+  display: none;
+}
+.vigeo-teacher-main-slider .slick-dots {
+    bottom: -6% !important;
+}
+.vigeo-banner-title {
+    padding: 20px 0 20px;
+}
+.vigeo-cart-success-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #CBFFC0;
+    color: #2A153C;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.vigeo-cart-success-message .success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    border-radius: 50%;
+    background: #2A153C;
+    color: #fff;
+    font-weight: 700;
+}
+
+.vigeo-teacher-content-wrapper {
+    position: relative;
+    z-index: 1;
+}
+
+.vigeo-teacher-wrapper {
+    position: relative;
+    z-index: 2;
+    overflow: visible;
+}
+
+.vigeo-teacher-main-slider {
+    position: relative;
+    z-index: 3;
+}
+
+.vigeo-teacher-main-slider .slick-list {
+    overflow: visible;
+}
+
+.vigeo-teacher-right {
+    margin-top: -100px;
+    position: relative;
+    z-index: 999;
+}
+.vigeo-teacher-main-slider .slick-list {
+    overflow: visible;
+}
+
+.vigeo-teacher-main-slider .slick-track {
+    overflow: visible;
+}
+.e-con.e-flex>.e-con-inner{
+	overflow: hidden;
+}
+h3.venue-title.vigeo-blog-title.h4.mb-10 {
+    color: rgba(42, 21, 60, 1);
+    font-weight: 600;
+}
